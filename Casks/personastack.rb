@@ -1,12 +1,13 @@
 cask "personastack" do
-  version "0.11.2"
-  sha256 "135ec640443c99774c454783f9766c31c1d7ca87a0743e6f1aeba37dd6a285c8"
+  version "0.12.1"
+  sha256 "c517989cb2971372b90a7f2fa43cb88c3aa972ba047245fd9d70bea464878abb"
 
   url "https://raw.githubusercontent.com/personastack/homebrew-tap/desktop-v#{version}/Downloads/PersonaStack-#{version}-developerid.dmg"
   name "PersonaStack"
   desc "Native macOS client for PersonaStack"
   homepage "https://my.personastack.ai"
 
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   pkg "Install PersonaStack.pkg"
