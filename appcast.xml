@@ -3,6 +3,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>PersonaStack 0.13.0</title>
+      <pubDate>Fri, 01 Jan 2027 20:30:22 GMT</pubDate>
+      <sparkle:version>0.13.0</sparkle:version>
+      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="markdown"># PersonaStack 0.13.0
+
+Release date: 2027-01-01
+
+## Changed
+
+- Drag the PersonaStack icon into System Settings when granting Mac permissions.
+- Select conversations inside the open chat window.
+
+## Fixed
+
+- Open the conversation when you start a persona chat instead of showing a blank window.
+- Keep PersonaStack running if the iMessage helper closes its connection.
+- Prevent overlapping OpenClaw requests during disconnect.</description>
+      <enclosure url="https://raw.githubusercontent.com/personastack/homebrew-tap/desktop-v0.13.0/Downloads/PersonaStack-0.13.0-developerid.dmg" length="39098327" type="application/x-apple-diskimage" sparkle:edSignature="PTNWeP4oidnXyF/80xqqsv5hfGLkdHAKRDAwyBam0Yfq/qlNeftCBsSHZOTaeBnKzZCHDPPWEJ3S9yycC5P0AQ==" sparkle:installationType="package"></enclosure>
+    </item>
+    <item>
       <title>PersonaStack 0.12.1</title>
       <pubDate>Sat, 12 Dec 2026 08:10:40 GMT</pubDate>
       <sparkle:version>0.12.1</sparkle:version>
@@ -868,6 +891,6 @@ Release date: 2026-09-30
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: t6bdsOnkGGIso153muPy2at4OuNQiMnuLWVpR2htkl/eXgw2EPZSA5r49QsbT19UuvhzEQwiY9pxQdxWNILwAw==
-length: 54846
+edSignature: 9/yLW0E052pPwB3RypU81kwliboH4ziJO/z0pC5cGzF803h77RZeFVop2WuNAVvTKQ2FDAWkfP0SD+E/3jRICQ==
+length: 56073
 -->
