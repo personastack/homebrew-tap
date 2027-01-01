@@ -1,6 +1,6 @@
 cask "personastack" do
-  version "0.12.1"
-  sha256 "c517989cb2971372b90a7f2fa43cb88c3aa972ba047245fd9d70bea464878abb"
+  version "0.13.0"
+  sha256 "9bf4bc122138aa1808b5db0eeaa68d6730ebc3ba3c7757ae0b5838fe36030c43"
 
   url "https://raw.githubusercontent.com/personastack/homebrew-tap/desktop-v#{version}/Downloads/PersonaStack-#{version}-developerid.dmg"
   name "PersonaStack"
